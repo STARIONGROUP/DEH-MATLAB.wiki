@@ -1,0 +1,16 @@
+## Development Environment
+
+The DEHP-MATLAB is developed using Visual Studio 2019 or later.
+
+The following tools are used by the RHEA development team:
+
+  - Visual Studio 2019 Professional (Community Edtion will work as well) or later
+  - Resharper Ultimate 2019.3 or later
+  - Git Extensions
+
+## Build
+
+The DEHP-MATLAB solution contains two *build* configurations:
+
+  - debug: used while developing new features
+  - release: used to create a build for release
