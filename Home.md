@@ -15,7 +15,7 @@ The DEH-MATLAB application is provided to the community under the GNU General Pu
 
 ## Contributing
 
-* [[CLA]]
+* [[CLA|Contributing and Licensing]]
 * [How to contribute](https://github.com/RHEAGROUP/DEH-MATLAB/blob/master/.github/CONTRIBUTING.md)
 
 ## Other Links
