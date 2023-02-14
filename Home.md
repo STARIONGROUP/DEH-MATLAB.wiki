@@ -1,5 +1,5 @@
-## What is the DEHP-MATLAB
-The DEHP-MATLAB is a WPF C# application. This application is the RHEA Group data adapter for sharing data between the software [Matlab](https://nl.mathworks.com/products/matlab.html) and an [ECSS-E-TM-10-25A](https://github.com/RHEAGROUP/DEH-ECOSIMPRO/wiki#ecss-e-tm-10-25a) data source.
+## What is the DEH-MATLAB
+The DEH-MATLAB is a WPF C# application. This application is the RHEA Group data adapter for sharing data between the software [Matlab](https://nl.mathworks.com/products/matlab.html) and an [ECSS-E-TM-10-25A](https://github.com/RHEAGROUP/COMET-IME-Community-Edition/wiki/ECSS-E-TM-10-25A) data source.
 
 ### ECSS-E-TM-10-25A
 
