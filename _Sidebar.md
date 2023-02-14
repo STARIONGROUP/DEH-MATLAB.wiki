@@ -1,4 +1,4 @@
-1. [[Purpose]]
+1. [[Purpose|Home]]
 2. [[Structure and Architecture]]
      1.  [[MVVM]]
 3. [[How it works]]
