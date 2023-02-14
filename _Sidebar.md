@@ -6,4 +6,4 @@
 6. [[Testing & Debugging]]
 7. [[Build & Release]]
 8. [[Getting Started]]
-9. [[Contributing & Licensing]]
+9. [[Contributing & Licensing|Contributing & Licensing]]
