@@ -9,10 +9,6 @@ The DEH-MATLAB makes use of the [DEHP Common library](https://github.com/RHEAGRO
 
 The DEH-MATLAB application is provided to the community under the GNU General Public License.
 
-## Documentation
-
-[[Documentation]]
-
 ## Contributing
 
 * [[CLA|Contributing and Licensing]]
