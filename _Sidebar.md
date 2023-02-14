@@ -1,5 +1,6 @@
 1. [[Purpose]]
 2. [[Structure and Architecture]]
+     1.  [[MVVM]]
 3. [[How it works]]
 4. [[Related Software]]
 5. [[Considerations]]
