@@ -1,3 +1,1 @@
-More content coming soon...
-
-> Remarks on testing and debugging
+There is no specific remarks related for testing and debugging process.
