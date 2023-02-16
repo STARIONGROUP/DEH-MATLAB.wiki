@@ -3,6 +3,7 @@
      1.  [[MVVM]]
      2.  [[Services]]
      3.  [[DstController]]
+     4.  [[Mapping Rules]]
 3. [[How it works]]
 4. [[Related Software]]
 5. [[Considerations]]
