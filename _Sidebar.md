@@ -1,7 +1,6 @@
 1. [[Purpose|Home]]
 2. [[Structure and Architecture]]
      1.  [[MVVM]]
-     2.  [[Mapping Rules]]
 3. [[How it works]]
 4. [[Related Software]]
 5. [[Considerations]]
